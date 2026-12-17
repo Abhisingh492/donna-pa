@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" font-family="Arial, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">From notes to stored vectors</title><desc id="desc">Markdown then Split sections then Gemini then Check vectors then Replace rows then Report count. Full replacement deletes the old rows before the first insert. Use a dedicated database.</desc>
+<rect width="1080" height="540" rx="24" fill="#0b1020"/>
+<text x="44" y="52" font-size="19" fill="#22d3ee" font-weight="700">DONNA    /    02</text>
+<text x="44" y="103" font-size="38" fill="#f8fafc" font-weight="700">From notes to stored vectors</text>
+<path d="M340 203h44l-9-9m9 9-9 9M688 203h44l-9-9m9 9-9 9M888 274v42l-9-9m9 9 9-9M740 388h-44l9-9m-9 9 9 9M392 388h-44l9-9m-9 9 9 9" fill="none" stroke="#94a3b8" stroke-width="3"/>
+<g transform="translate(44 137)">
+<rect width="296" height="132" rx="14" fill="#182239" stroke="#cbd5e1" stroke-opacity=".45"/>
+<text x="20" y="34" font-size="17" fill="#cbd5e1" font-weight="700">01   /   INPUT</text>
+<text x="20" y="74" font-size="28" fill="#f8fafc" font-weight="700">Markdown</text>
+<text x="20" y="107" font-size="21" fill="#cbd5e1" font-weight="400">Local knowledge files</text>
+</g>
+<g transform="translate(392 137)">
+<rect width="296" height="132" rx="14" fill="#182239" stroke="#a5b4fc" stroke-opacity=".45"/>
+<text x="20" y="34" font-size="17" fill="#a5b4fc" font-weight="700">02   /   SCRIPT</text>
+<text x="20" y="74" font-size="28" fill="#f8fafc" font-weight="700">Split sections</text>
+<text x="20" y="107" font-size="21" fill="#cbd5e1" font-weight="400">One chunk per body</text>
+</g>
+<g transform="translate(740 137)">
+<rect width="296" height="132" rx="14" fill="#182239" stroke="#22d3ee" stroke-opacity=".45"/>
+<text x="20" y="34" font-size="17" fill="#22d3ee" font-weight="700">03   /   AI</text>
+<text x="20" y="74" font-size="28" fill="#f8fafc" font-weight="700">Gemini</text>
+<text x="20" y="107" font-size="21" fill="#cbd5e1" font-weight="400">5 chunks per batch</text>
+</g>
+<g transform="translate(740 322)">
+<rect width="296" height="132" rx="14" fill="#182239" stroke="#a5b4fc" stroke-opacity=".45"/>
+<text x="20" y="34" font-size="17" fill="#a5b4fc" font-weight="700">04   /   SCRIPT</text>
+<text x="20" y="74" font-size="28" fill="#f8fafc" font-weight="700">Check vectors</text>
+<text x="20" y="107" font-size="21" fill="#cbd5e1" font-weight="400">768 values + L2 norm</text>
+</g>
+<g transform="translate(392 322)">
+<rect width="296" height="132" rx="14" fill="#182239" stroke="#5eead4" stroke-opacity=".45"/>
+<text x="20" y="34" font-size="17" fill="#5eead4" font-weight="700">05   /   STORE</text>
+<text x="20" y="74" font-size="28" fill="#f8fafc" font-weight="700">Replace rows</text>
+<text x="20" y="107" font-size="21" fill="#cbd5e1" font-weight="400">50 inserts per batch</text>
+</g>
+<g transform="translate(44 322)">
+<rect width="296" height="132" rx="14" fill="#182239" stroke="#a5b4fc" stroke-opacity=".45"/>
+<text x="20" y="34" font-size="17" fill="#a5b4fc" font-weight="700">06   /   SCRIPT</text>
+<text x="20" y="74" font-size="28" fill="#f8fafc" font-weight="700">Report count</text>
+<text x="20" y="107" font-size="21" fill="#cbd5e1" font-weight="400">Exact table size</text>
+</g>
+<text x="44" y="505" font-size="21" fill="#fcd38d" font-weight="400">Full replacement deletes the old rows before the first insert. Use a dedicated database.</text>
+</svg>
