@@ -138,4 +138,4 @@ Once your services are configured, run `npm run dev` and open [localhost:3000](h
 
 ## Contact
 
-**Abhishek Singh** · [LinkedIn](https://www.linkedin.com/in/abhishek-singh-76b07a15b) · [GitHub](https://github.com/Abhisingh492) · [singh.abhishek151193@gmail.com](mailto:singh.abhishek151193@gmail.com)
+**Abhishek Singh** · [LinkedIn](https://www.linkedin.com/in/abhisingh492/) · [GitHub](https://github.com/Abhisingh492) · [singh.abhishek151193@gmail.com](mailto:singh.abhishek151193@gmail.com)
